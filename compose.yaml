@@ -37,10 +37,7 @@ x-topo:
   parameters:
     TARGET_MEMORY_KIB:
       description: "Optional target memory in KiB. Omit to skip the memory check."
-      source:
-        provider: topo.memory
-        group: system-memory
-        fact: memory.total
+      source: target.memory.total
     HF_REPO_ID:
       description: "Hugging Face repository containing config.yaml and an ONNX Runtime GenAI bundle"
       default: "Arm/qwen3-0-6b-onnx-genai-int4-kquantlast-emb-int4"
