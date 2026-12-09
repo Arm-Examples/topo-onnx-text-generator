@@ -41,6 +41,7 @@ x-topo:
     HF_REPO_ID:
       description: "Hugging Face repository containing config.yaml and an ONNX Runtime GenAI bundle"
       default: "Arm/qwen3-0-6b-onnx-genai-int4-kquantlast-emb-int4"
+      browser_picker: "https://developer.arm.com/ai/models?task=text-generation&format=onnx"
       hints:
         meta.type: huggingface.repo-id
         model.task: text-generation
